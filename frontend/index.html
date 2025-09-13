@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản lý Nhân viên</title>
+    <link rel="stylesheet" href="./static/style.css">
+</head>
+<body>
+    <h1>Danh sách Nhân viên</h1>
+    <div class="searchBar">
+        <select id="searchField" class="searchBox">
+            <option value="Manv">Mã nhân viên</option>
+            <option value="Tennv">Tên nhân viên</option>
+            <option value="Diachi">Địa chỉ</option>
+            <option value="SoDT">Điện thoại</option>
+        </select>
+        <input type="text" id="searchValue" class="searchValue" placeholder="Nhập thông tin cần tìm">
+        <button onclick="searchEmployee()">Tìm kiếm</button>
+        <button onclick="fetchEmployees()">Hiển thị tất cả</button>
+    </div>
+    <button onclick="showAddForm()">Thêm nhân viên</button>
+    <table id="employeeTable">
+        <thead>
+            <tr>
+                <th>Mã NV</th>
+                <th>Tên NV</th>
+                <th>Ngày sinh</th>
+                <th>Giới tính</th>
+                <th>Địa chỉ</th>
+                <th>SĐT</th>
+                <th>Email</th>
+                <th>Chức vụ</th>
+                <th>Lương</th>
+                <th>Hành động</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <!-- Form thêm/sửa nhân viên -->
+    <div id="employeeForm" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeForm()">&times;</span>
+        <h2 id="formTitle">Thêm nhân viên</h2>
+
+        <form id="form" class="form-grid">
+        <div class="form-group">
+            <label>Mã NV:</label>
+            <input type="text" id="Manv" required>
+        </div>
+        <div class="form-group">
+            <label>Tên NV:</label>
+            <input type="text" id="Tennv" required>
+        </div>
+        <div class="form-group">
+            <label>Ngày sinh:</label>
+            <input type="date" id="NgSinh" required>
+        </div>
+        <div class="form-group">
+            <label>Giới tính:</label>
+            <input type="text" id="Gioitinh">
+        </div>
+        <div class="form-group">
+            <label>Địa chỉ:</label>
+            <input type="text" id="Diachi">
+        </div>
+        <div class="form-group">
+            <label>SĐT:</label>
+            <input type="text" id="SoDT">
+        </div>
+        <div class="form-group">
+            <label>Email:</label>
+            <input type="email" id="Email">
+        </div>
+        <div class="form-group">
+            <label>Chức vụ:</label>
+            <input type="text" id="Chucvu">
+        </div>
+        <div class="form-group">
+            <label>Lương:</label>
+            <input type="number" id="Luong">
+        </div>
+        </form>
+
+        <button type="submit" form="form">Lưu</button>
+    </div>
+    </div>
+
+    <script src="./static/script.js"></script>
+</body>
+</html>

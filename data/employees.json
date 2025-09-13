@@ -1,0 +1,57 @@
+[
+  {
+    "Manv": "NVBH001",
+    "Tennv": "Huỳnh Nhật Tân",
+    "NgSinh": {"$date": "2001-08-12T17:00:00.000Z"},
+    "Gioitinh": "Nam",
+    "Diachi": "Tỉnh Bến Tre",
+    "SoDT": "035449948",
+    "Email": "nhattan123@gmail.com",
+    "Chucvu": "Nhân viên bảo hành",
+    "Luong": 7500000
+  },
+  {
+    "Manv": "NVBH002",
+    "Tennv": "Nguyễn Thị Lan",
+    "NgSinh": {"$date":"1999-05-20T17:00:00.000Z"},
+    "Gioitinh": "Nữ",
+    "Diachi": "Quận 3, TP.HCM",
+    "SoDT": "0912345678",
+    "Email": "lannguyen@gmail.com",
+    "Chucvu": "Nhân viên bán hàng",
+    "Luong": 6800000
+  },
+  {
+    "Manv": "NVBH003",
+    "Tennv": "Trần Văn Minh",
+    "NgSinh": {"$date":"1998-12-01T17:00:00.000Z"},
+    "Gioitinh": "Nam",
+    "Diachi": "Hà Nội",
+    "SoDT": "0987654321",
+    "Email": "minhtran98@yahoo.com",
+    "Chucvu": "Kỹ sư IT",
+    "Luong": 12000000
+  },
+  {
+    "Manv": "NVBH004",
+    "Tennv": "Phạm Thị Hồng",
+    "NgSinh": {"$date":"2000-07-15T17:00:00.000Z"},
+    "Gioitinh": "Nữ",
+    "Diachi": "Đồng Nai",
+    "SoDT": "0933344556",
+    "Email": "hongpham2000@gmail.com",
+    "Chucvu": "Nhân viên kế toán",
+    "Luong": 9000000
+  },
+  {
+    "Manv": "NVBH005",
+    "Tennv": "Lê Quang Huy",
+    "NgSinh": {"$date":"1997-11-30T17:00:00.000Z"},
+    "Gioitinh": "Nam",
+    "Diachi": "Huế",
+    "SoDT": "0977888999",
+    "Email": "lequanghuy97@gmail.com",
+    "Chucvu": "Nhân viên kỹ thuật",
+    "Luong": 10000000
+  }
+]
